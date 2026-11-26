@@ -1,0 +1,14 @@
+{
+  "name": "sua-casa-activity-registration",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx netlify dev",
+    "test": "node --test",
+    "db:migrate": "psql \"${NETLIFY_DATABASE_URL:-$DATABASE_URL}\" -f database/001_schema_and_seed.sql"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
